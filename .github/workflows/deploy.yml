@@ -96,8 +96,8 @@ jobs:
           if [ -z "$SENTRY_AUTH_TOKEN" ]; then
             echo "::warning::SENTRY_AUTH_TOKEN no está definido: no se suben los source maps a Sentry"
           else
-            npx sentry-cli sourcemaps inject dist/agenda/browser
-            npx sentry-cli sourcemaps upload --release "$SENTRY_RELEASE" dist/agenda/browser
+            npx sentry sourcemaps inject dist/agenda/browser
+            npx sentry sourcemaps upload --release "$SENTRY_RELEASE" dist/agenda/browser
           fi
           find dist/agenda/browser -name '*.map' -delete
 
