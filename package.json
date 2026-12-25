@@ -45,5 +45,8 @@
   },
   "keywords": [],
   "author": "Jairo ST",
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "domutils": ">=4.1.0"
+  }
 }
